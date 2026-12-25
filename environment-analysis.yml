@@ -1,0 +1,28 @@
+name: smallsat-analysis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy=2.2
+  - pandas=2.3
+  - scipy=1.15
+  - scikit-learn=1.7
+  - joblib
+  - threadpoolctl
+  - pyproj
+  - pyogrio
+  - rasterio=1.4
+  - affine
+  - geopandas
+  - fiona
+  - shapely>=2
+  - matplotlib=3.10
+  - seaborn
+  - cartopy
+  - pillow
+  - tifffile
+  - openpyxl
+  - requests
+  - pip
+  - pip:
+      - opencv-python-headless==5.0.0.93

@@ -1,0 +1,14 @@
+# Shared defaults for the SmallSat trait manuscript.
+text.color: black
+axes.titlecolor: black
+axes.edgecolor: black
+axes.labelcolor: black
+xtick.color: black
+ytick.color: black
+xtick.labelcolor: black
+ytick.labelcolor: black
+axes.labelweight: bold
+savefig.format: png
+savefig.dpi: 1000
+pdf.fonttype: 42
+svg.fonttype: none
